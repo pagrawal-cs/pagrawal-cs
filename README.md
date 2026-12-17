@@ -1,6 +1,6 @@
 # Hi there, I'm Priya!👋
 
-I'm a Computer Science student at the **University of Illinois Urbana-Champaign (UIUC)** interested in building impactful software and exploring the intersection of technology, AI, and real-world applications.
+I'm a Computer Science student at the **University of Illinois Urbana-Champaign (UIUC)** interested in building impactful software and exploring the intersection of technology, AI, and real-world applications. I enjoy turning ideas into practical solutions that solve real-world problems and make everyday experiences easier.
 
 ---
 
@@ -8,7 +8,7 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 
 - 🎓 **CS @ UIUC:** Pursuing a B.S. in Computer Science at the University of Illinois Urbana-Champaign (Class of 2028).
 - 🤖 **Interests:** Software Engineering, Artificial Intelligence, Machine Learning, Distributed Systems, and Full-Stack Development.
-- 🌱 **Currently Exploring:** Building scalable applications, AI-powered tools, and reliable software systems.
+- 🌱 **Currently Exploring:** Building practical, user-focused applications that solve everyday problems and make people's lives a little easier.
 - 🤝 **Leadership:** Corporate Co-Chair of Women in Computer Science (WCS) at UIUC.
 
 ---
