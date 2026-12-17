@@ -6,7 +6,7 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 
 ### 🚀 About Me
 
-- 🎓 **CS @ UIUC:** Pursuing a B.S. in Computer Science at the University of Illinois Urbana-Champaign (Class of 2029).
+- 🎓 **CS @ UIUC:** Pursuing a B.S. in Computer Science at the University of Illinois Urbana-Champaign (Class of 2028).
 - 🤖 **Interests:** Software Engineering, Artificial Intelligence, Machine Learning, Distributed Systems, and Full-Stack Development.
 - 🌱 **Currently Exploring:** Building scalable applications, AI-powered tools, and reliable software systems.
 - 🤝 **Leadership:** Corporate Co-Chair of Women in Computer Science (WCS) at UIUC.
@@ -15,13 +15,13 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 
 ### 🛠️ Tech Stack
 
-**Languages**
+**Languages**   
 `Python` `Java` `C++` `JavaScript` `SQL`
 
-**Frameworks & Libraries**
+**Frameworks & Libraries**  
 `React` `Node.js` `Express.js`
 
-**Databases & Tools**
+**Databases & Tools**   
 `Git` `GitHub` `MongoDB` `Selenium` `Podman`
 
 ---
@@ -29,14 +29,14 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 ### 💻 Featured Projects
 
 #### 🍽️ [TasteSync | Restaurant Recommendation Platform](https://github.com/kushaltrivedi31/TasteSync-CS-222-)
-**Technologies:** `TypeScript` `React` `JavaScript`
+**Tech:** `TypeScript` `React` `JavaScript`
 
 - Collaborated with a team to develop a restaurant recommendation application designed to help users discover dining options.
 - Worked on improving the user experience through features such as saved food favorites, recommendation history, and dietary preference filters.
 - Contributed to feature planning, implementation, testing, and team collaboration throughout the software development lifecycle.
 
 #### 🚌 [NCHS Bus App | Real-Time Bus Tracking Application](https://github.com/NCHS-Software-Engineering/NCHS_Bus_App)
-**Technologies:** `Node.js` `Express.js` `MongoDB` `Socket.io`
+**Tech:** `Node.js` `Express.js` `MongoDB` `Socket.io`
 
 - Developed a bus tracking application to help students access transportation information.
 - Utilized Socket.io for real-time communication and updates.
@@ -60,6 +60,6 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 
 ### 📫 Let's Connect!
 
-- **GitHub:** [pagrawal-cs](https://github.com/pagrawal-cs)
-- **LinkedIn:** [Add your LinkedIn URL](www.linkedin.com/in/priya-agrawal-826096283)
-- **Email:** [Add your email](mailto:pagrawal.1562@gmail.com)
+- **LinkedIn:** [www.linkedin.com/in/priya-agrawal-826096283](www.linkedin.com/in/priya-agrawal-826096283)
+- **Email:** [pagrawal.1562@gmail.com](mailto:pagrawal.1562@gmail.com)
+- **Website:** [https://priya-agrawal-uiuc.base44.app/](https://priya-agrawal-uiuc.base44.app/)
