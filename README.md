@@ -16,15 +16,12 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 ### 🛠️ Tech Stack
 
 **Languages**
-
 `Python` `Java` `C++` `JavaScript` `SQL`
 
 **Frameworks & Libraries**
-
 `React` `Node.js` `Express.js`
 
 **Databases & Tools**
-
 `Git` `GitHub` `MongoDB` `Selenium` `Podman`
 
 ---
@@ -32,18 +29,14 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 ### 💻 Featured Projects
 
 #### 🍽️ [TasteSync | Restaurant Recommendation Platform](https://github.com/kushaltrivedi31/TasteSync-CS-222-)
-
 **Technologies:** `TypeScript` `React` `JavaScript`
 
 - Collaborated with a team to develop a restaurant recommendation application designed to help users discover dining options.
 - Worked on improving the user experience through features such as saved food favorites, recommendation history, and dietary preference filters.
 - Contributed to feature planning, implementation, testing, and team collaboration throughout the software development lifecycle.
 
-#### 🚌 NCHS Bus App | Real-Time Bus Tracking Application
-
+#### 🚌 [NCHS Bus App | Real-Time Bus Tracking Application](https://github.com/NCHS-Software-Engineering/NCHS_Bus_App)
 **Technologies:** `Node.js` `Express.js` `MongoDB` `Socket.io`
-
-[View Repository](https://github.com/NCHS-Software-Engineering/NCHS_Bus_App)
 
 - Developed a bus tracking application to help students access transportation information.
 - Utilized Socket.io for real-time communication and updates.
@@ -54,13 +47,11 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 ### 💼 Experience & Leadership
 
 #### 💻 IBM | Software Developer Intern
-
 - Worked on enterprise application modernization, supporting the migration of IBM Cognos Analytics from v10 to v11.
 - Investigated and addressed Selenium test failures across a large collection of application pages and repositories.
 - Worked with tools including Podman and Selenium in an enterprise software environment.
 
 #### 🤝 Women in Computer Science (WCS) @ UIUC | Corporate Co-Chair
-
 - Lead corporate outreach and sponsorship initiatives to build relationships between technology companies and WCS members.
 - Coordinate corporate events, networking opportunities, and company partnerships.
 - Help create opportunities for students to connect with industry professionals.
