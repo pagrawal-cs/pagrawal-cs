@@ -1,4 +1,4 @@
-# Hi, I'm Priya!👋
+# Hi there, I'm Priya!👋
 
 I'm a Computer Science student at the **University of Illinois Urbana-Champaign (UIUC)** interested in building impactful software and exploring the intersection of technology, AI, and real-world applications.
 
