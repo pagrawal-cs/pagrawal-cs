@@ -8,9 +8,10 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 
 - 🎓 **CS @ UIUC:** Pursuing a B.S. in Computer Science at the University of Illinois Urbana-Champaign (Class of 2028).
 - 🤖 **Interests:** Software Engineering, Artificial Intelligence, Machine Learning, Distributed Systems, and Full-Stack Development.
-- 🌱 **Currently Exploring:** Building practical, user-focused applications that solve everyday problems and make people's lives a little easier.
+- 🌱 **Currently Exploring:** Building scalable applications, AI-powered tools, and reliable software systems.
 - 🤝 **Leadership:** Corporate Co-Chair of Women in Computer Science (WCS) at UIUC.
-
+- 💡 **My Goal:** To create software that people genuinely find useful and want to incorporate into their day-to-day lives.
+  
 ---
 
 ### 🛠️ Tech Stack
