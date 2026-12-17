@@ -61,6 +61,6 @@ I'm a Computer Science student at the **University of Illinois Urbana-Champaign 
 
 ### 📫 Let's Connect!
 
-- **LinkedIn:** [www.linkedin.com/in/priya-agrawal-826096283](www.linkedin.com/in/priya-agrawal-826096283)
+- **LinkedIn:** [www.linkedin.com/in/priya-agrawal-826096283](https://www.linkedin.com/in/priya-agrawal-826096283)
 - **Email:** [pagrawal.1562@gmail.com](mailto:pagrawal.1562@gmail.com)
 - **Website:** [https://priya-agrawal-uiuc.base44.app/](https://priya-agrawal-uiuc.base44.app/)
